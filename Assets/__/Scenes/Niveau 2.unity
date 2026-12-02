@@ -1733,51 +1733,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
---- !u!1 &156530235
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 156530237}
-  - component: {fileID: 156530236}
-  m_Layer: 0
-  m_Name: TriggerTimerZeroScene2
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &156530236
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 156530235}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1dd345480a0a02040b98cb05004d88f1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TriggerTimerZeroScene2
-  nomDeLaScene: "Game Over Sc\xE8ne 2"
---- !u!4 &156530237
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 156530235}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 100.25214, y: 1.2, z: 46.24538}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &165244949 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3755855717322859988, guid: eed54a613be71b543a99e53a8e2914de, type: 3}
@@ -2655,11 +2610,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Size.y
-      value: 0.32286355
+      value: 0.49171194
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Center.y
-      value: 0.059235938
+      value: 0.14366017
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -7082,6 +7037,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
       insertIndex: -1
       addedObject: {fileID: 737572200}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 737572205}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 737572204}
   m_SourcePrefab: {fileID: 100100000, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
 --- !u!1001 &677271144
 PrefabInstance:
@@ -7452,11 +7413,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 815190759}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
       insertIndex: -1
       addedObject: {fileID: 815190752}
     - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
       insertIndex: -1
       addedObject: {fileID: 815190756}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 815190757}
   m_SourcePrefab: {fileID: 100100000, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
 --- !u!1001 &689864865
 PrefabInstance:
@@ -8009,7 +7976,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
@@ -8134,6 +8101,41 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!65 &737572204
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737572190}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10, y: 1, z: 0.99999994}
+  m_Center: {x: 0.0000038146973, y: 0, z: 0}
+--- !u!114 &737572205
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 737572190}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb40c57cd12c3c47b292b916398575b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  suivreRotation: 1
+  distanceDetection: 0.2
 --- !u!1001 &746452178
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8392,6 +8394,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2060479217}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2060479222}
+    - targetCorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2060479221}
   m_SourcePrefab: {fileID: 100100000, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
 --- !u!1001 &776067195
 PrefabInstance:
@@ -9186,7 +9194,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
@@ -9214,6 +9222,41 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &815190757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815190750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb40c57cd12c3c47b292b916398575b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  suivreRotation: 1
+  distanceDetection: 0.2
+--- !u!65 &815190759
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 815190750}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10.15, y: 1, z: 1}
+  m_Center: {x: 0.0000038146973, y: 0, z: -0.0000019073486}
 --- !u!1001 &820423651
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10933,7 +10976,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Size.y
-      value: 0.3150225
+      value: 0.49223343
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Enabled
@@ -10941,7 +10984,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Center.y
-      value: 0.055315483
+      value: 0.14392091
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -11905,7 +11948,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Size.y
-      value: 0.31694493
+      value: 0.50135595
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Enabled
@@ -11913,7 +11956,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Center.y
-      value: 0.05627663
+      value: 0.14848213
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -12333,8 +12376,8 @@ MonoBehaviour:
   onFinished:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 156530236}
-        m_TargetAssemblyTypeName: TriggerTimerZeroScene2, Assembly-CSharp
+      - m_Target: {fileID: 1678856743}
+        m_TargetAssemblyTypeName: TriggerTimerZero, Assembly-CSharp
         m_MethodName: ChangeScene
         m_Mode: 1
         m_Arguments:
@@ -17497,7 +17540,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
@@ -17558,7 +17601,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1.5, z: 1}
+  m_Size: {x: 10.03, y: 1.5, z: 1}
   m_Center: {x: 0, y: -0.00000047683716, z: 0.00000047683716}
 --- !u!4 &1357651364 stripped
 Transform:
@@ -20025,8 +20068,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5009179
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
+      propertyPath: m_Center.y
+      value: 0.14826317
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -20156,8 +20207,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
+      propertyPath: m_Size.y
+      value: 0.5100659
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
+      propertyPath: m_Center.y
+      value: 0.15283723
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -21656,6 +21715,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4860276692040879404, guid: c708a3b79cd542b42bbfedb17e213bc1, type: 3}
   m_PrefabInstance: {fileID: 886950491}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1678856742
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1678856744}
+  - component: {fileID: 1678856743}
+  m_Layer: 0
+  m_Name: TriggerTimerZero
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1678856743
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678856742}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a246c9443e0c7f41a7ce249e79d8944, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerTimerZero
+  nomDeLaScene: Game Over
+--- !u!4 &1678856744
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1678856742}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 18.45971, y: 11.12, z: -5.76558}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1692812537 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1720045518790498, guid: d48f60124060f8548b8a1868eb1885ad, type: 3}
@@ -23550,7 +23654,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Size.y
-      value: 0.34598404
+      value: 0.49389428
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Enabled
@@ -23558,7 +23662,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_Center.y
-      value: 0.07079623
+      value: 0.14475134
       objectReference: {fileID: 0}
     - target: {fileID: 8599611378149640851, guid: f40485068dde52a449e18df705e80c12, type: 3}
       propertyPath: m_IsTrigger
@@ -25510,7 +25614,7 @@ BoxCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
@@ -25538,6 +25642,41 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!65 &2060479221
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2060479211}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 9.99, y: 1, z: 0.99999994}
+  m_Center: {x: 0.0000038146973, y: 0.00000047683716, z: 0}
+--- !u!114 &2060479222
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2060479211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efb40c57cd12c3c47b292b916398575b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MovingPlatform
+  suivreRotation: 1
+  distanceDetection: 0.2
 --- !u!1001 &2067934925
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -26639,5 +26778,5 @@ SceneRoots:
   - {fileID: 1767498494}
   - {fileID: 367959039}
   - {fileID: 1021218708}
-  - {fileID: 156530237}
+  - {fileID: 1678856744}
   - {fileID: 1244805160}
