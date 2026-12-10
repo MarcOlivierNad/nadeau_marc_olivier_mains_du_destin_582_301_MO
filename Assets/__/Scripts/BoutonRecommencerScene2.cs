@@ -6,7 +6,7 @@ public class BoutonRecommencerScene2 : MonoBehaviour
     public string nomDeLaScene = "Niveau 2"; // Nom exact ☝️
 
 
-    public void ChangeScene()
+    public void ChangeLaScene()
     {
         SceneManager.LoadScene("Niveau 2");
     }

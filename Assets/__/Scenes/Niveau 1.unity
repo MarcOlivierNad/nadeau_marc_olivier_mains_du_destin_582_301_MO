@@ -689,7 +689,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &43455701
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1200,7 +1200,7 @@ AudioSource:
   m_GameObject: {fileID: 105049704}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -2122051772549017782, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: fe6f11f7e9a35d84d8524bae0a6b38e9, type: 3}
   m_PlayOnAwake: 1
@@ -8363,7 +8363,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 974238578668270715, guid: c708a3b79cd542b42bbfedb17e213bc1, type: 3}
       propertyPath: MoveSpeed
-      value: 200.1
+      value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 974238578668270715, guid: c708a3b79cd542b42bbfedb17e213bc1, type: 3}
       propertyPath: SprintSpeed
@@ -9369,11 +9369,11 @@ AudioSource:
   m_GameObject: {fileID: 1445971628}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -7568325150599733556, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 657466f4f7039134f9a8e9abe83d9629, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.214
+  m_Volume: 0.587
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -11917,7 +11917,7 @@ AudioSource:
   m_GameObject: {fileID: 1754913634}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -7568325150599733556, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 47c666fdbee32ff49bbafef3d6f5f7a9, type: 3}
   m_PlayOnAwake: 0
@@ -14971,7 +14971,7 @@ AudioSource:
   m_GameObject: {fileID: 2119631615}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -7568325150599733556, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 47c666fdbee32ff49bbafef3d6f5f7a9, type: 3}
   m_PlayOnAwake: 0

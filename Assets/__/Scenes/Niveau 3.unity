@@ -1565,7 +1565,7 @@ AudioSource:
   m_GameObject: {fileID: 200605242}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -2122051772549017782, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 9bee8e19a95dbfb4295ad73855024580, type: 3}
   m_PlayOnAwake: 1
@@ -4764,11 +4764,11 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Tenez les bonnes touches de\nvotre clavier enfonc\xE9es pour\ntrouver
-    le mot de passe"
+  m_text: "Tenez les bonnes touches de\nvotre clavier enfonc\xE9es simultan\xE9ment\ntemps
+    pour trouver le mot de passe"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
+  m_sharedMaterial: {fileID: 5774315317476266246, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4865,7 +4865,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 5774315317476266246, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4905,7 +4905,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0.104, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 34.42, y: 25.776363}
+  m_AnchoredPosition: {x: 33.57, y: 26.49}
   m_SizeDelta: {x: 35.9, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &578278596
@@ -5196,8 +5196,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Appuyez sur Y pour activer
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
+  m_sharedMaterial: {fileID: 5774315317476266246, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5294,7 +5294,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  - {fileID: 5774315317476266246, guid: 624eeea80bc16d74387e81c0e7264741, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5334,7 +5334,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0.104, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 35.9, y: 22.71}
+  m_AnchoredPosition: {x: 36.07, y: 22.71}
   m_SizeDelta: {x: 35.9, y: 5}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &613008989
@@ -28324,7 +28324,7 @@ AudioSource:
   m_GameObject: {fileID: 2060503708}
   m_Enabled: 1
   serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
+  OutputAudioMixerGroup: {fileID: -7568325150599733556, guid: 004b2fcbabdc7154c910954e2503d802, type: 2}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 125999520c8e20a4da3431c35d4a4d01, type: 3}
   m_PlayOnAwake: 0
