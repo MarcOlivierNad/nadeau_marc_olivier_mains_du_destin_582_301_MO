@@ -1,3 +1,19 @@
+## Description
+
+L'agent secret John O'Connell se faufile dans une base militaire d'un pays ennemi pour accéder à une machine comportant les renseignements les plus confidentiels de leur armée. Il ne se doute cependant pas une seule seconde qu'un piège complètement inattendu se refermera sur lui.
+
+Dans ce jeu de plateforme, vous devez l'aider à éviter les obstacles de sécurité installés dans la base militaire dans laquelle il se faufile et ramasser des objets permettant de rendre la machine fonctionnelle.
+
+## Commandes
+
+WASD - Marcher vers l'avant, vers la gauche, vers la droite et reculer
+E et Y - Interagir avec les objets
+Espace - Sauter 
+
+## Lien Itch.io 
+
+https://marcoliviernad.itch.io/hands-of-fate
+
 ## Crédits  <br>
 
 Textures :  <br>
